@@ -24,7 +24,7 @@ log-2026-05-27.txt
     .\strukturverktyg.ps1
 
  Om du inte vill byta katalog kan du köra skriptet med fullständig sökväg:
-    & "C:\Sökväg\Till\Skriptet\strukturverktyg.ps1"
+     "C:\Sökväg\Till\Skriptet\strukturverktyg.ps1"
 
  Huvudmappen skapas i den aktuella arbetskatalogen.
  Kontrollera din aktuella katalog med:
