@@ -1,4 +1,4 @@
-function Skapa-Struktur {
+function SkapaStruktur {
     param (
         [string]$Namn
     )
